@@ -30,6 +30,7 @@
                         <hr />
                         <div class="text-end">
                             <a href="#" class="btn btn-danger">Comprar</a>
+                            
                         </div>
                     </div>
                 </div>
